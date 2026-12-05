@@ -1,13 +1,13 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "idelab",
+  "name": "aurabeach",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist"
   },
   "routes": [
     {
-      "pattern": "idelab.com",
+      "pattern": "aurabeach.com",
       "custom_domain": true
     }
   ]
