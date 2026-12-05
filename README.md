@@ -1,6 +1,6 @@
-# metagoods
+# idelab
 
-A minimal React app that displays the metagoods name.
+A minimal React app that displays the idelab name.
 
 ## Local development
 
@@ -23,6 +23,6 @@ npx wrangler login
 npm run deploy
 ```
 
-Wrangler publishes the `dist` directory as static assets for the `metagoods` Worker. To use `www.metagoods.com`, add it as a custom domain in the Worker settings and make sure its DNS is managed by Cloudflare. The existing `CNAME` file records the domain previously used for GitHub Pages; Cloudflare uses the Worker custom-domain setting instead.
+Wrangler publishes the `dist` directory as static assets for the `idelab` Worker. To use `www.idelab.com`, add it as a custom domain in the Worker settings and make sure its DNS is managed by Cloudflare. The existing `CNAME` file records the domain previously used for GitHub Pages; Cloudflare uses the Worker custom-domain setting instead.
 
 To deploy automatically on pushes to `main`, add the `CLOUDFLARE_API_TOKEN` (with permission to deploy Workers) and `CLOUDFLARE_ACCOUNT_ID` repository Actions secrets. The workflow also supports manual runs from the Actions tab on `main`.

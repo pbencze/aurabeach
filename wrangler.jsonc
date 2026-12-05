@@ -1,13 +1,13 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "metagoods",
+  "name": "idelab",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist"
   },
   "routes": [
     {
-      "pattern": "metagoods.com",
+      "pattern": "idelab.com",
       "custom_domain": true
     }
   ]

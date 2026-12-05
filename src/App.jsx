@@ -1,7 +1,7 @@
 export default function App() {
   return (
     <main>
-      <h1>metagoods</h1>
+      <h1>idelab</h1>
     </main>
   );
 }
