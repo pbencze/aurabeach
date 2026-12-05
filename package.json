@@ -11,10 +11,14 @@
   },
   "dependencies": {
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "update": "^0.4.2"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.1",
+    "@cloudflare/workers-types": "^5.20261203.1",
     "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "wrangler": "^4.171.0"
   }
